@@ -1,8 +1,8 @@
-## why is the sky blue
+## Why is the sky blue
 because of all the blue stuff
 tags: sky, blue
 
-## what does FAQ mean
+## What does FAQ mean
 Frequently asked question
 tags: faq
 
